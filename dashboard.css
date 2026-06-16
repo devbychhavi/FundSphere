@@ -1,0 +1,312 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+
+background:
+linear-gradient(
+135deg,
+#f8fafc,
+#eef2ff
+);
+
+min-height:100vh;
+
+padding:40px;
+}
+
+/* PAGE TITLE */
+
+h1{
+
+text-align:center;
+
+font-size:3rem;
+
+font-weight:700;
+
+color:#111827;
+
+margin-bottom:50px;
+}
+
+/* GRID */
+
+#campaignContainer{
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(380px,1fr));
+
+gap:30px;
+}
+
+/* CARD */
+
+.card{
+
+background:white;
+
+border-radius:25px;
+
+overflow:hidden;
+
+box-shadow:
+0 15px 40px rgba(0,0,0,.08);
+
+transition:.4s;
+
+position:relative;
+}
+
+.card:hover{
+
+transform:
+translateY(-10px);
+
+box-shadow:
+0 25px 60px rgba(37,99,235,.15);
+}
+
+/* IMAGE */
+
+.card img{
+
+width:100%;
+height:250px;
+
+object-fit:cover;
+
+display:block;
+
+transition:.5s;
+}
+
+.card:hover img{
+
+transform:scale(1.05);
+}
+
+/* CONTENT */
+
+.card-content{
+
+padding:25px;
+}
+
+.card-content h2{
+
+font-size:1.5rem;
+
+margin-bottom:10px;
+
+color:#111827;
+}
+
+.card-content p{
+
+color:#6b7280;
+
+line-height:1.7;
+
+margin-bottom:12px;
+}
+
+/* FUND INFO */
+
+.goal{
+
+font-weight:600;
+
+color:#111827;
+
+margin-bottom:5px;
+}
+
+.raised{
+
+font-weight:700;
+
+color:#2563eb;
+
+margin-bottom:15px;
+}
+
+/* PROGRESS */
+
+.progress-bar{
+
+width:100%;
+height:12px;
+
+background:#e5e7eb;
+
+border-radius:30px;
+
+overflow:hidden;
+
+margin:18px 0;
+}
+
+.progress{
+
+height:100%;
+
+background:
+linear-gradient(
+90deg,
+#2563eb,
+#7c3aed
+);
+
+border-radius:30px;
+
+transition:1s;
+}
+
+/* DONATION INPUT */
+
+.card-content input{
+
+width:100%;
+
+padding:14px;
+
+border:
+1px solid #dbeafe;
+
+border-radius:12px;
+
+margin:15px 0;
+
+font-size:15px;
+
+outline:none;
+
+transition:.3s;
+}
+
+.card-content input:focus{
+
+border-color:#2563eb;
+
+box-shadow:
+0 0 0 4px rgba(37,99,235,.15);
+}
+
+/* BUTTONS */
+
+.card button{
+
+padding:13px 22px;
+
+border:none;
+
+border-radius:12px;
+
+cursor:pointer;
+
+font-weight:600;
+
+font-size:14px;
+
+transition:.3s;
+
+margin-top:10px;
+
+margin-right:10px;
+
+background:
+linear-gradient(
+135deg,
+#2563eb,
+#7c3aed
+);
+
+color:white;
+}
+
+.card button:hover{
+
+transform:
+translateY(-4px);
+
+box-shadow:
+0 12px 25px rgba(124,58,237,.35);
+}
+
+/* DELETE BUTTON */
+
+.delete-btn{
+
+background:
+linear-gradient(
+135deg,
+#ef4444,
+#dc2626
+) !important;
+}
+
+.delete-btn:hover{
+
+box-shadow:
+0 12px 25px rgba(239,68,68,.35);
+}
+
+/* BADGE */
+
+.card::before{
+
+content:"Active";
+
+position:absolute;
+
+top:15px;
+right:15px;
+
+padding:8px 15px;
+
+font-size:12px;
+
+font-weight:700;
+
+color:white;
+
+background:
+linear-gradient(
+135deg,
+#10b981,
+#059669
+);
+
+border-radius:30px;
+
+z-index:10;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+body{
+padding:20px;
+}
+
+h1{
+font-size:2.2rem;
+}
+
+#campaignContainer{
+grid-template-columns:1fr;
+}
+
+.card img{
+height:220px;
+}
+
+} 

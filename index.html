@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FundSphere - Crowdfunding Platform</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+rel="stylesheet">
+</head>
+
+<body>
+
+<nav>
+<div class="logo">FundSphere</div>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#campaigns">Campaigns</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+<div class="nav-buttons">
+
+<button onclick="window.location.href='create.html'">
+Create Campaign
+</button>
+
+</div>
+
+</nav>
+<section class="hero" id="home">
+
+<div class="hero-text">
+
+<h1>Turn Your Ideas Into Reality</h1>
+
+<p>
+Launch campaigns, raise funds, and bring meaningful projects
+to life with the support of people around the world.
+</p>
+
+<div class="hero-btns">
+<button class="start-btn">Start Fundraising</button>
+<button class="explore-btn">Explore Projects</button>
+</div>
+
+<div class="trust-badge">
+
+<span>✓ Secure Funding</span>
+
+<span>✓ 1200+ Campaigns</span>
+
+<span>✓ Trusted by Creators</span>
+
+</div>
+
+</div>
+
+<div class="hero-image">
+<img src="https://images.unsplash.com/photo-1556740749-887f6717d7e4?w=700" alt="">
+</div>
+
+</section>
+
+
+<section class="campaigns" id="campaigns">
+
+<h2>Featured Campaigns</h2>
+
+<div class="campaign-grid">
+
+<div class="campaign-card">
+
+<img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?w=700" alt="Education">
+
+<h3>Education For All</h3>
+
+<p>Helping underprivileged children get quality education.</p>  
+
+<div class="progress-bar">
+<div class="progress"></div>
+</div>
+
+<span>₹80,000 raised of ₹1,00,000</span>
+
+<button>Donate Now</button>
+
+</div>
+
+<div class="campaign-card">
+
+<img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=700" alt="Medical">
+
+<h3>Medical Support</h3>
+
+<p>Support emergency healthcare for families in need.</p>
+
+<div class="progress-bar">
+<div class="progress progress2"></div>
+</div>
+
+<span>₹60,000 raised of ₹1,00,000</span>
+
+<button>Donate Now</button>
+
+</div>
+
+<div class="campaign-card">
+
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=700" alt="Startup">
+
+<h3>Startup Funding</h3>
+
+<p>Helping young entrepreneurs launch innovative ideas.</p>
+
+<div class="progress-bar">
+<div class="progress progress3"></div>
+</div>
+
+<span>₹45,000 raised of ₹1,00,000</span>
+
+<button>Donate Now</button>
+
+</div>
+
+</div>
+
+<!-- User Created Campaigns -->
+<div id="userCampaigns"></div>
+
+</section>
+
+<section class="steps">
+
+<h2>How It Works</h2>
+
+<div class="steps-grid">
+
+<div>
+<i class="fa-solid fa-lightbulb"></i>
+<h3>Create Idea</h3>
+<p>Share your vision.</p>
+</div>
+
+<div>
+<i class="fa-solid fa-hand-holding-dollar"></i>
+<h3>Raise Funds</h3>
+<p>Collect contributions.</p>
+</div>
+
+<div>
+<i class="fa-solid fa-rocket"></i>
+<h3>Launch Project</h3>
+<p>Turn dreams into reality.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="testimonials">
+
+<h2>Success Stories</h2>
+
+<div class="testimonial-container">
+
+<div class="testimonial-card">
+<img src="https://randomuser.me/api/portraits/women/44.jpg" alt="">
+<h3>Amelia</h3>
+<p>
+"FundSphere helped me raise funds for my education.
+Within 2 weeks I reached my goal."
+</p>
+</div>
+
+<div class="testimonial-card">
+<img src="https://randomuser.me/api/portraits/men/32.jpg" alt="">
+<h3>James</h3>
+<p>
+"The platform is easy to use and helped me launch
+my startup successfully."
+</p>
+</div>
+
+<div class="testimonial-card">
+<img src="https://randomuser.me/api/portraits/women/65.jpg" alt="">
+<h3>Jennifer</h3>
+<p>
+"I received amazing support for my medical campaign."
+</p>
+</div>
+
+</div>
+
+</section>
+
+<div class="wave-divider"></div>
+
+<section class="impact" id="about">
+    <h2>About FundSphere</h2>
+
+<p>
+At FundSphere, we believe every great idea deserves an opportunity to grow. Our platform empowers entrepreneurs, non-profit organizations, creators, and individuals to raise funds efficiently through secure and transparent crowdfunding. With thousands of successful campaigns and a growing community of donors, FundSphere is helping transform innovative ideas, social initiatives, and life-changing projects into reality across the world.
+</p>
+
+
+<div class="impact-grid">
+
+<div>
+<h3 id="funds">0</h3>
+<p>Funds Raised</p>
+</div>
+
+<div>
+<h3 id="campaignCount">0</h3>
+<p>Campaigns</p>
+</div>
+
+<div>
+<h3 id="donors">0</h3>
+<p>Happy Donors</p>
+</div>
+
+<div>
+<h3 id="success">0</h3>
+<p>Success Rate</p>
+</div>
+
+</div>
+
+</section>  
+
+<section class="contact" id="contact">
+
+<h2>Contact Us</h2>
+
+<form id="contactForm">
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<textarea placeholder="Your Message" required></textarea>
+
+<button type="submit">
+Send Message
+</button>
+
+</form>
+
+</section>
+
+<section class="cta">
+
+<h2>Ready To Start Your Campaign?</h2>
+
+<p>
+Join thousands of creators raising funds and changing lives.
+</p>
+
+<button>Start Now</button>
+
+</section>
+
+<footer>
+<p>© 2026 FundSphere | Crowdfunding Platform</p>
+</footer>
+
+
+
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
